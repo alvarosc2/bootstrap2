@@ -1,0 +1,22 @@
+.container {
+    border: 2px solid red;
+}
+
+.carta {
+    aspect-ratio: 5 / 7;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.carta img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+.mazo {
+    width: 100%;
+    max-width: calc(480px + var(--bs-gutter-x) + var(--bs-gutter-x) + var(--bs-gutter-x) + var(--bs-gutter-x));
+    margin-inline: auto;
+}

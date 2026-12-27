@@ -1,0 +1,19 @@
+.timer {
+    background: linear-gradient(180deg,
+            #10234a 0%,
+            #07152e 100%);
+
+    border: 3px solid #3467aa;
+    border-radius: 22px;
+
+    padding: 8px 14px;
+
+    color: #ffffff;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    box-shadow:
+        0 5px 0 #061024,
+        0 8px 15px rgba(0, 0, 0, 0.35);
+}

@@ -1,0 +1,27 @@
+.sound-button {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    background: linear-gradient(145deg,
+            #102b57,
+            #07152e);
+
+    border: 3px solid #4b8bd8;
+    border-radius: 50%;
+
+    box-shadow:
+        0 5px 0 #061024,
+        0 8px 15px rgba(0, 0, 0, 0.35);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
